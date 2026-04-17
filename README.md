@@ -43,9 +43,3 @@ Install latest Java version and run the jar file.
 You can also use the java code provided here and paste it to VsCode.
 
 ---
-
-# NOTA PARA USUÁRIOS DE VSCODE:
-
-- Não esqueça de instalar as extensões para poder trabalhar em Java:
-
-<img width="917" height="488" alt="image" src="https://github.com/user-attachments/assets/00710e2a-ea99-445a-8403-1a074f725ba3" />
